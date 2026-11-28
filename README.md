@@ -34,7 +34,7 @@ project:
   resources:
     deployment_url: https://software-9c1b8.web.app/
     repo_url: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub
-    documentation_url:
+    documentation_url: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/tree/main/Docs
 
 documentation_details:
   install_guide:
