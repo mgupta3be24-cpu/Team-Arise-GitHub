@@ -46,7 +46,7 @@ documentation:
   academic:
     proposal_pdf_url: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/tree/main/Project_Proposal
     progress_pdf_url: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/blob/main/Docs/Progression_Report.pdf
-    submission_pdf_url: ""
+    submission_pdf_url: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/edit/main/README.md
 
 extra:
 ---
