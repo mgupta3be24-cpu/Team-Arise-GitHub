@@ -1,96 +1,143 @@
+---
+
+team_name: Team Arise
+members:
+
+- name: Madhav Gupta
+  roll_no: 1024170175
+  group: 3Q11
+  strength: Strong problem-solving and analytical thinking skills
+  role: Bug solving and back-end implementation
+- name: Pratham Verma
+  roll_no: 1024170028
+  group: 3Q11
+  strength: Effective teamwork and application development skills
+  role: Front-end and software deployment&#x20;
+- name: Dishant Kumar
+  roll_no: 1024170324
+  group: 3Q11
+  strength: Technical understanding and designing skills
+  role: Designing of Front-end and Software testing
+
+project:
+title: Smart Lab Management & Continuous Evaluation System
+subtitle: A centralized Flutter application for managing laboratory activities, student records, attendance, and continuous evaluation.
+abstract: >-
+The Smart Lab Management & Continuous Evaluation System is a centralized
+application designed to simplify laboratory administration and academic
+record management. Developed using Flutter and Firebase, it supports
+student and team management, laboratory activity records, attendance
+tracking, and continuous evaluation. The system aims to reduce manual
+record keeping, improve information organization, and make laboratory
+management more efficient.
+resources:
+deployment_url: [https://software-9c1b8.web.app/](https://software-9c1b8.web.app/)
+repo_url: [https://github.com/mgupta3be24-cpu/Team-Arise-GitHub](https://github.com/mgupta3be24-cpu/Team-Arise-GitHub)
+documentation_url:
+
+documentation_details:
+install_guide:
+tutorials:
+api_reference:
+blog_journal:
+academic:
+proposal_pdf_url:
+progress_pdf_url:
+submission_pdf_url:
+
 # Smart Lab Management & Continuous Evaluation System
 
-**Team Arise** | Flutter Application
+A centralized Flutter application for managing laboratory activities, student records, attendance, and continuous evaluation.
 
-A centralized laboratory management system designed to organize student records, teams, laboratory activities, attendance, and continuous evaluation.
+## About
 
-## 📌 Table of Contents
+Laboratory management in academic institutions involves handling student information, organizing teams, recording laboratory activities, tracking attendance, and maintaining evaluation records. When these activities are managed manually or across separate platforms, they can become time-consuming and difficult to organize.
 
-- [About the Project](#-about-the-project)
-- [Features](#-features)
-- [Technology Stack](#-technology-stack)
-- [Project Structure](#-project-structure)
-- [Live Application](#-live-application)
-- [Team Members](#-team-members)
-- [Future Scope](#-future-scope)
+The Smart Lab Management & Continuous Evaluation System aims to provide a centralized digital platform that simplifies these administrative activities and makes laboratory-related academic information easier to access and manage.
 
-## 🎯 About the Project
+## Intent
 
-The Smart Lab Management & Continuous Evaluation System aims to simplify the management of laboratory activities and academic records.
+The intent of this project is to simplify and organize laboratory administration through a centralized software solution. In academic institutions, laboratory instructors regularly manage multiple student groups, maintain attendance records, monitor practical activities, and evaluate student performance throughout a semester.
 
-The system provides a centralized platform for organizing student information, managing teams, maintaining laboratory records, and supporting attendance and continuous evaluation.
+Traditional record-keeping methods can result in repetitive administrative work, scattered information, difficulties in updating records, and increased chances of human error.
 
-It is intended to reduce manual record keeping and make laboratory-related information easier to manage.
+The proposed system provides a unified platform for managing student records, organizing students into teams, maintaining laboratory activity information, and supporting attendance and continuous evaluation.
 
-## ✨ Features
+The application is developed using Flutter and Dart, with Firebase and Cloud Firestore providing backend services and data storage. Excel import functionality is intended to simplify the process of adding structured student and team information.
 
-- **Student Management:** Maintain and organize student records.
-- **Team Management:** Organize students into teams and groups.
-- **Laboratory Activities:** Maintain records related to laboratory activities.
-- **Attendance Management:** Support attendance tracking.
-- **Continuous Evaluation:** Organize marks, feedback, and evaluation records.
-- **Excel Import:** Support importing structured student or team information through Excel files.
+The primary use cases include:
 
-*Feature availability should be verified against the current application.*
+- Managing student information and academic records.
+- Creating and organizing laboratory teams.
+- Maintaining laboratory activity records.
+- Tracking student attendance.
+- Organizing marks, feedback, and continuous evaluation records.
+- Importing student and team information through Excel files.
 
-## 🛠️ Technology Stack
+The overall objective is to reduce manual effort, improve data organization, and provide a more efficient approach to laboratory management.
 
-| Technology | Purpose |
-|---|---|
-| Flutter | Application development |
-| Dart | Application programming language |
-| Firebase | Backend services |
-| Cloud Firestore | Database and data storage |
-| Excel | Student and team data import |
+## Problem Statement
 
-## 📁 Project Structure
+Let (S) represent the set of students, (T) the set of laboratory teams, (A) the set of laboratory activities, and (E) the set of evaluation records.
 
-The repository contains the following major directories and files:
+The objective is to develop a centralized system that maintains relationships between these entities and supports the organized management of laboratory information.
 
-- `Assets/` — Project assets and diagrams.
-- `Database-and-Code/` — Database-related resources and code.
-- `Docs/` — Project documentation, journals, and reports.
-- `Project_Proposal/` — Project proposal materials.
-- `docs/` — Project website files, including `index.html` and `index.md`.
-- `README.md` — Project overview and documentation.
-- `LICENSE` — Project license information.
+The system aims to provide functions for student and team management, activity record maintenance, attendance tracking, and continuous evaluation while minimizing manual administrative effort and information inconsistency.
 
-## 🌐 Live Application
+Formally, the system seeks to improve the efficiency of laboratory administration by reducing redundant record-management operations and maintaining organized, accessible academic information.
 
-Access the application here:
+## Experimental Setup
 
-**[Open Smart Lab Management System](https://software-9c1b8.web.app/)**
+The project is developed as a Flutter-based application using Dart as its primary programming language. Flutter provides the application interface, while Firebase services and Cloud Firestore are used for backend functionality and data storage.
 
-## 👨‍💻 Team Members
+The application is organized around the major requirements of laboratory administration, including student management, team organization, laboratory activities, attendance, and continuous evaluation.
 
-**Team Name: Team Arise**
+The main components of the experimental setup are:
 
-| S. No. | Name |
-|---:|---|
-| 1 | Madhav Gupta |
-| 2 | Pratham Verma |
-| 3 | Dishant Kumar |
+1. **Application Development:** Flutter is used to develop the user interface and application functionality, allowing the system to support multiple platforms.
 
-## 🚀 Future Scope
+2. **Backend and Database:** Firebase and Cloud Firestore provide backend services and a centralized mechanism for storing and managing application data.
 
-Potential future improvements include:
+3. **Student and Team Management:** Student information and team-related records are organized to support laboratory group administration.
 
-- Student login and a dedicated student portal.
-- Online laboratory report submissions.
-- QR-based attendance management.
-- Notifications and reminders.
-- Evaluation analytics and report generation.
-- Role-based access control.
+4. **Attendance and Evaluation:** The system provides functionality for maintaining attendance and continuous evaluation records.
 
-These enhancements are proposed future developments and are not necessarily part of the current implementation.
+5. **Excel Import:** Structured information can be imported through Excel files to simplify student and team data entry.
 
-## 🎓 Project Information
+6. **Deployment:** The application is deployed using Firebase Hosting and can be accessed through its web deployment.
 
-This project is developed as part of an academic software engineering project at **Thapar Institute of Engineering and Technology**.
+The project is intended to address the administrative challenges associated with conventional laboratory record management. Its functionality can be assessed by verifying the supported operations, checking the consistency of stored records, and evaluating the ease of managing student and laboratory information.
+
+## Results
+
+The project delivers a centralized application for organizing laboratory-related academic information. It brings together the major administrative requirements of student management, team organization, laboratory activities, attendance, and continuous evaluation.
+
+The deployed application provides an accessible interface for interacting with the system.
+
+**Application deployment:** [https://software-9c1b8.web.app/](https://software-9c1b8.web.app/)
+
+The major expected outcomes are:
+
+| Area                  | Outcome                                        |
+| --------------------- | ---------------------------------------------- |
+| Student Management    | Organized student records                      |
+| Team Management       | Structured student groups                      |
+| Laboratory Activities | Centralized activity records                   |
+| Attendance            | Digital attendance management                  |
+| Continuous Evaluation | Organized marks and feedback records           |
+| Excel Import          | Simplified structured data entry               |
+| Database              | Centralized data storage using Cloud Firestore |
+
+The system provides a foundation for reducing manual record keeping and improving the organization of laboratory administration. Actual performance improvements and quantitative evaluation results require systematic testing and measurement.
+
+## Conclusion
+
+The Smart Lab Management & Continuous Evaluation System provides a centralized approach to managing laboratory activities and academic records. By integrating student management, team organization, attendance, and continuous evaluation into one application, it aims to simplify laboratory administration and reduce manual effort.
+
+Future enhancements may include student portals, online report submissions, QR-based attendance, notifications, analytics, and role-based access control.
 
 ---
 
-<p align="center">
-  <strong>Developed by Team Arise</strong><br>
-  Smart Lab Management & Continuous Evaluation System
-</p>
+**Developed by Team Arise**
+
+Thapar Institute of Engineering and Technology
