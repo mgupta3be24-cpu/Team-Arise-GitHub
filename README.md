@@ -22,7 +22,7 @@ members:
 project:
 title: Smart Lab Management & Continuous Evaluation System
 subtitle: A centralized Flutter application for managing laboratory activities, student records, attendance, and continuous evaluation.
-abstract: >-
+abstract: 
 The Smart Lab Management & Continuous Evaluation System is a centralized
 application designed to simplify laboratory administration and academic
 record management. Developed using Flutter and Firebase, it supports
