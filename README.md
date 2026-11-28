@@ -1,49 +1,60 @@
 ---
-
 team_name: Team Arise
-members:
 
-- name: Madhav Gupta
-  roll_no: 1024170175
-  group: 3Q11
-  strength: Strong problem-solving and analytical thinking skills
-  role: Bug solving and back-end implementation
-- name: Pratham Verma
-  roll_no: 1024170028
-  group: 3Q11
-  strength: Effective teamwork and application development skills
-  role: Front-end and software deployment&#x20;
-- name: Dishant Kumar
-  roll_no: 1024170324
-  group: 3Q11
-  strength: Technical understanding and designing skills
-  role: Designing of Front-end and Software testing
+members:
+  - name: Madhav Gupta
+    roll_no: 1024170175
+    group: 3Q11
+    strength: Strong problem-solving and analytical thinking skills
+    role: Bug solving and back-end implementation
+
+  - name: Pratham Verma
+    roll_no: 1024170028
+    group: 3Q11
+    strength: Effective teamwork and application development skills
+    role: Front-end development and software deployment
+
+  - name: Dishant Kumar
+    roll_no: 1024170324
+    group: 3Q11
+    strength: Technical understanding and designing skills
+    role: Front-end design and software testing
 
 project:
-title: Smart Lab Management & Continuous Evaluation System
-subtitle: A centralized Flutter application for managing laboratory activities, student records, attendance, and continuous evaluation.
-abstract: >-
-The Smart Lab Management & Continuous Evaluation System is a centralized
-application designed to simplify laboratory administration and academic
-record management. Developed using Flutter and Firebase, it supports
-student and team management, laboratory activity records, attendance
-tracking, and continuous evaluation. The system aims to reduce manual
-record keeping, improve information organization, and make laboratory
-management more efficient.
-resources:
-deployment_url: [https://software-9c1b8.web.app/](https://software-9c1b8.web.app/)
-repo_url: [https://github.com/mgupta3be24-cpu/Team-Arise-GitHub](https://github.com/mgupta3be24-cpu/Team-Arise-GitHub)
-documentation_url:
+  title: Smart Lab Management & Continuous Evaluation System
+  subtitle: A centralized Flutter application for managing laboratory activities, student records, attendance, and continuous evaluation.
+  abstract: >-
+    The Smart Lab Management & Continuous Evaluation System is a centralized
+    application designed to simplify laboratory administration and academic
+    record management. Developed using Flutter and Firebase, it supports
+    student and team management, laboratory activity records, attendance
+    tracking, and continuous evaluation. The system aims to reduce manual
+    record keeping, improve information organization, and make laboratory
+    management more efficient.
+  resources:
+    deployment_url: https://software-9c1b8.web.app/
+    repo_url: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub
+    documentation_url:
 
 documentation_details:
-install_guide:
-tutorials:
-api_reference:
-blog_journal:
-academic:
-proposal_pdf_url:
-progress_pdf_url:
-submission_pdf_url:
+  install_guide:
+  tutorials:
+  api_reference:
+  blog_journal:
+  academic:
+    proposal_pdf_url:
+    progress_pdf_url:
+    submission_pdf_url:
+
+extra:
+  institution: Thapar Institute of Engineering and Technology
+  technology_stack:
+    - Flutter
+    - Dart
+    - Firebase
+    - Cloud Firestore
+    - Excel
+---
 
 # Smart Lab Management & Continuous Evaluation System
 
@@ -63,7 +74,7 @@ Traditional record-keeping methods can result in repetitive administrative work,
 
 The proposed system provides a unified platform for managing student records, organizing students into teams, maintaining laboratory activity information, and supporting attendance and continuous evaluation.
 
-The application is developed using Flutter and Dart, with Firebase and Cloud Firestore providing backend services and data storage. Excel import functionality is intended to simplify the process of adding structured student and team information.
+The application is developed using Flutter and Dart, with Firebase and Cloud Firestore providing backend services and data storage. Excel import functionality simplifies the process of adding structured student and team information.
 
 The primary use cases include:
 
@@ -78,7 +89,7 @@ The overall objective is to reduce manual effort, improve data organization, and
 
 ## Problem Statement
 
-Let (S) represent the set of students, (T) the set of laboratory teams, (A) the set of laboratory activities, and (E) the set of evaluation records.
+Let S represent the set of students, T the set of laboratory teams, A the set of laboratory activities, and E the set of evaluation records.
 
 The objective is to develop a centralized system that maintains relationships between these entities and supports the organized management of laboratory information.
 
@@ -114,19 +125,19 @@ The project delivers a centralized application for organizing laboratory-related
 
 The deployed application provides an accessible interface for interacting with the system.
 
-**Application deployment:** [https://software-9c1b8.web.app/](https://software-9c1b8.web.app/)
+**Application deployment:** [Open Smart Lab Management System](https://software-9c1b8.web.app/)
 
 The major expected outcomes are:
 
-| Area                  | Outcome                                        |
-| --------------------- | ---------------------------------------------- |
-| Student Management    | Organized student records                      |
-| Team Management       | Structured student groups                      |
-| Laboratory Activities | Centralized activity records                   |
-| Attendance            | Digital attendance management                  |
-| Continuous Evaluation | Organized marks and feedback records           |
-| Excel Import          | Simplified structured data entry               |
-| Database              | Centralized data storage using Cloud Firestore |
+| Area | Outcome |
+|---|---|
+| Student Management | Organized student records |
+| Team Management | Structured student groups |
+| Laboratory Activities | Centralized activity records |
+| Attendance | Digital attendance management |
+| Continuous Evaluation | Organized marks and feedback records |
+| Excel Import | Simplified structured data entry |
+| Database | Centralized data storage using Cloud Firestore |
 
 The system provides a foundation for reducing manual record keeping and improving the organization of laboratory administration. Actual performance improvements and quantitative evaluation results require systematic testing and measurement.
 
