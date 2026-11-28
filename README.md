@@ -49,13 +49,6 @@ documentation:
     submission_pdf_url: ""
 
 extra:
-  institution: Thapar Institute of Engineering and Technology
-  technology_stack:
-    - Flutter
-    - Dart
-    - Firebase
-    - Cloud Firestore
-    - Excel
 ---
 
 # Smart Lab Management & Continuous Evaluation System
