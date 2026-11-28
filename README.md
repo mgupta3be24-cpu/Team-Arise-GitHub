@@ -37,7 +37,7 @@ project:
     documentation_url: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/tree/main/Docs
 
 documentation_details: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/blob/main/README.md
-  install_guide:
+  install_guide: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/blob/main/Docs/INSTALL_GUIDE.md
   tutorials: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/blob/main/Docs/Tutorial.md
   api_reference: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/blob/main/Docs/API_REFERENCE.md
   blog_journal: https://github.com/mgupta3be24-cpu/Team-Arise-GitHub/tree/main/Docs/Journal
